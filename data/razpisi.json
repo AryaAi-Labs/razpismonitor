@@ -1,5 +1,19 @@
 {
-  "scraped_at": "2026-12-31T05:00:21.776089",
-  "count": 0,
-  "razpisi": []
+  "scraped_at": "2026-12-31T12:51:33.119368",
+  "count": 1,
+  "razpisi": [
+    {
+      "external_id": "EJN-JN-84461",
+      "vir": "e-JN",
+      "naslov": "Gradbeni nadzor za izvedbo projekta: OPREMLJANJE AGLOMERACIJE ZABUKOVICA 2019 – I. DEL",
+      "narocnik": "OBČINA ŽALEC",
+      "cpv_kode": "",
+      "vrednost": null,
+      "vrednost_eur": null,
+      "rok_za_oddajo": "2027-02-18",
+      "datum_objave": "2026-12-31",
+      "link": "https://ejn.gov.si/ponudba/pages/aktualno/aktualno_jnc_podrobno.xhtml?zadevaId=84461",
+      "status": "odprt"
+    }
+  ]
 }
